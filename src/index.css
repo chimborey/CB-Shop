@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* font-title */
+.font-title{
+      font-family: "Fjalla One", sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700; 
+      text-transform: capitalize;
+      color: rgb(20, 104, 177);
+}
+/* font-text */
+.font-text{
+      font-family: "Smooch Sans", sans-serif;
+      font-size: 1rem;
+      font-weight: 400; 
+      text-align: justify;
+      transition: all 0.3s ease;
+      color: rgb(45, 116, 179);
+      text-transform: capitalize;
+}
+.font-text:hover {
+      color: #ff6347; /* Cambia el color al pasar el mouse */
+      transform: scale(1.2);
+}
+/* font-desc */
+.font-desc{
+      font-family: "Playwrite NZ Basic", cursive;
+      font-size: 0.9rem;
+      font-weight: 400; 
+      text-align: justify;
+      color: #ff6347;
+}
+/* btn */
+.btn{
+      background-color: #ff6347;
+      color: white;
+      padding: 0.5rem 2rem;
+      border-radius: 0.50rem;
+      transition: background-color 0.3s ease;
+}
+.btn:hover {
+      background-color: #ff4500; /* Cambia el color al pasar el mouse */  
+}
+/* bg-gradient */
+ .bg-gradient {
+      background: linear-gradient(red, #ff7e5f, #feb47b, blue);
+}
